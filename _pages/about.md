@@ -5,7 +5,7 @@ permalink: /
 recent_news:
   - date: "12/2026"
     date_source: "Both acceptances confirmed by the user and OpenReview screenshot; final decisions on December 16, 2026: https://iclr.cc/Conferences/2027/CallForPapers"
-    text: 'Our papers <a href="https://arxiv.org/abs/2609.34036">UOPD</a> and <a href="https://openreview.net/forum?id=YuF0QT9OI7">TIDE</a> are accepted to ICLR 2027.'
+    text: 'Our papers <a href="https://arxiv.org/abs/2609.34036">UOPD</a> and TIDE are accepted to ICLR 2027.'
   - date: "11/2026"
     date_source: "User-confirmed acceptance; https://2027.eacl.org/calls/papers/"
     paper_type: survey
